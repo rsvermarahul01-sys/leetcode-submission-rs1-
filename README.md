@@ -13,6 +13,7 @@
 | [0203-remove-linked-list-elements](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0328-odd-even-linked-list) |
+| [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Math
 |  |
@@ -27,6 +28,7 @@
 ## Stack
 |  |
 | ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Hash Table
 |  |
@@ -46,4 +48,12 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0142-linked-list-cycle-ii) |
+## Array
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
