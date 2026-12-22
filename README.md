@@ -15,6 +15,7 @@
 | [0328-odd-even-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0328-odd-even-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Math
 |  |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [2181-merge-nodes-in-between-zeros](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2181-merge-nodes-in-between-zeros) |
 <!---LeetCode Topics End-->
