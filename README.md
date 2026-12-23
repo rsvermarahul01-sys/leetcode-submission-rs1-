@@ -75,8 +75,18 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 <!---LeetCode Topics End-->
