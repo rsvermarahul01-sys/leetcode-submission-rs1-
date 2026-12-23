@@ -6,6 +6,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0142-linked-list-cycle-ii) |
@@ -89,4 +90,20 @@
 |  |
 | ------- |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
