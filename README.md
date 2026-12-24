@@ -31,6 +31,7 @@
 ## Stack
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Hash Table
@@ -76,18 +77,21 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0101-symmetric-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
 |  |
