@@ -80,6 +80,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
@@ -88,12 +89,14 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0101-symmetric-tree) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -117,4 +120,12 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
+## String
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
