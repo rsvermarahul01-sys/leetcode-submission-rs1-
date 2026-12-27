@@ -84,6 +84,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
@@ -97,6 +98,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Depth-First Search
@@ -107,6 +109,7 @@
 | [0112-path-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Breadth-First Search
@@ -117,6 +120,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0226-invert-binary-tree) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Divide and Conquer
 |  |
