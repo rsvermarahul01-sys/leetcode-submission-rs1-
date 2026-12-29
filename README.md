@@ -92,6 +92,7 @@
 | [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0617-merge-two-binary-trees) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
@@ -109,6 +110,7 @@
 | [0257-binary-tree-paths](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0617-merge-two-binary-trees) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
 ## Depth-First Search
 |  |
@@ -167,4 +169,5 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
