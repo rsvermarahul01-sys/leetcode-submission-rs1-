@@ -99,6 +99,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -121,6 +122,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -136,6 +138,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0965-univalued-binary-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -153,6 +156,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -186,6 +190,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -194,4 +199,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Greedy
+|  |
+| ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
