@@ -8,6 +8,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0141-linked-list-cycle](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -84,6 +85,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
@@ -105,6 +107,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0145-binary-tree-postorder-traversal) |
@@ -149,6 +152,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0023-merge-k-sorted-lists) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -178,6 +182,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0701-insert-into-a-binary-search-tree) |
