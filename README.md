@@ -60,6 +60,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0001-two-sum) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1019-next-greater-node-in-linked-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1019-next-greater-node-in-linked-list) |
 ## Monotonic Stack
 |  |
@@ -211,4 +212,8 @@
 |  |
 | ------- |
 | [1382-balance-a-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/1382-balance-a-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
