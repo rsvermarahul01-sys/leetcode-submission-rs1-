@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0160-intersection-of-two-linked-lists) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/rsvermarahul01-sys/leetcode-submission-rs1-/tree/master/0217-contains-duplicate) |
